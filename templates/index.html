@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>AI ChatBot</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+
+<body>
+
+
+<div class="app-container">
+
+
+
+    <!-- Sidebar -->
+
+    <div class="sidebar">
+
+
+        <h2>💬 Chat History</h2>
+
+
+
+        <button class="new-chat" onclick="newChat()">
+
+            + New Chat
+
+        </button>
+
+
+
+        <div id="history-list">
+
+            <!-- History loads here -->
+
+        </div>
+
+
+
+    </div>
+
+
+
+
+
+
+
+    <!-- Main Chat -->
+
+    <div class="chat-container">
+
+
+
+        <!-- Header -->
+
+        <div class="chat-header">
+
+
+            <h1>
+                🤖 AI ChatBot
+            </h1>
+
+
+
+            <div class="user-info">
+
+
+                Welcome, {{ current_user.username }}
+
+
+                <a href="/logout">
+
+                    Logout
+
+                </a>
+
+
+            </div>
+
+
+
+        </div>
+
+
+
+
+
+
+
+        <!-- Messages -->
+
+
+        <div id="chat-box">
+
+
+            <div class="message bot-message">
+
+                Hello 👋 How can I help you?
+
+            </div>
+
+
+        </div>
+
+
+
+
+
+
+
+
+        <!-- Input -->
+
+
+        <div class="chat-input">
+
+
+            <input
+
+                type="text"
+
+                id="message"
+
+                placeholder="Ask anything..."
+
+            >
+
+
+
+            <button onclick="sendMessage()">
+
+                Send
+
+            </button>
+
+
+        </div>
+
+
+
+    </div>
+
+
+
+</div>
+
+
+
+
+
+
+
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+
+
+</body>
+
+
+</html>

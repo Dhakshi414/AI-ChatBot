@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Signup - AI ChatBot</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+
+<body>
+
+
+<div class="auth-container">
+
+
+    <div class="auth-card">
+
+
+        <h1>🤖 Create Account</h1>
+
+        <p>Join your AI assistant</p>
+
+
+
+        <form method="POST">
+
+
+            <input 
+                type="text"
+                name="username"
+                placeholder="Enter username"
+                required
+            >
+
+
+            <input 
+                type="password"
+                name="password"
+                placeholder="Enter password"
+                required
+            >
+
+
+            <button type="submit">
+                Signup
+            </button>
+
+
+        </form>
+
+
+
+        <p>
+            Already have an account?
+            <a href="/login">
+                Login
+            </a>
+        </p>
+
+
+    </div>
+
+
+</div>
+
+
+</body>
+
+</html>
